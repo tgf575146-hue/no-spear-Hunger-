@@ -1,0 +1,17 @@
+name: MyPlugin
+version: 1.0
+main: me.my.Main
+api-version: '1.21'
+commands:
+  enable:
+    description: Secret unlock
+  myheavycore:
+    description: Heavy core kit
+  myeffort:
+    description: Give yourself an effect
+  myplayer:
+    description: See player coordinates
+  food:
+    description: Get food
+  hide:
+    description: Hide an enchant from the item tooltip
